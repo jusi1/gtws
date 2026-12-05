@@ -1,0 +1,340 @@
+{
+ "places": [
+  {
+   "id": "tokio",
+   "name": "Tokio",
+   "region": "Shibuya LOVEZ",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.6595,
+   "lon": 139.7005,
+   "date": "2026-12-04",
+   "note": "Gran Turismo World Series 2026 – World Finals. Die Bühne kurz vor dem großen Finale: Rigs, Lichtshow und Kamerakran sind bereit.",
+   "photos": [
+    {
+     "src": "photos/tokio-world-finals-2026.jpg",
+     "caption": "World Finals Tokyo – Bühne beim Aufbau vor dem Manufacturers Cup"
+    },
+    {
+     "src": "photos/9a5db293c616e685ba7f4c48fb0470b4.jpg",
+     "caption": "Gran Turismo World Series: Bühne mit Simulatoren und blauer Lichtshow"
+    },
+    {
+     "src": "photos/553f0432b575ad6a72391603e443038e.jpg",
+     "caption": "Rote Arena beim Gran Turismo Nations Cup 2024 in Tokio"
+    },
+    {
+     "src": "photos/cb888d225f5685f8db1119e8c1c9b106.jpg",
+     "caption": "Gran Turismo World Series Bühne mit blauen Lichtstrahlen und Mount Panorama"
+    },
+    {
+     "src": "photos/62bbf967520555e449b8d09b97b23f3c.jpg",
+     "caption": "Leerer Theatersaal in tiefblauem Licht mit Scheinwerfern"
+    },
+    {
+     "src": "photos/41b278ebd5835beb3fff300e5f9434e1.jpg",
+     "caption": "Gran Turismo World Series: Bühne mit Rennsimulatoren und roter Lichtshow"
+    }
+   ]
+  },
+  {
+   "id": "singapur",
+   "name": "Singapur",
+   "region": "Sands Theatre, Marina Bay Sands",
+   "country": "Singapur",
+   "cc": "SG",
+   "lat": 1.2834,
+   "lon": 103.8607,
+   "date": "2026-10-03",
+   "note": "Gran Turismo World Series 2026 – Round 3, das erste World-Series-Event in Südostasien.",
+   "photos": [
+    {
+     "src": "photos/singapur-round3-2026.jpg",
+     "caption": "Grand Final im Sands Theatre – Runde 5 von 20 auf der großen Leinwand"
+    },
+    {
+     "src": "photos/e8d299ab241f4807094de79b90edeffe.jpg",
+     "caption": "Trophäe und Simulatoren bei der Gran Turismo World Series in Singapur"
+    },
+    {
+     "src": "photos/c875075e38b8e5246c746d6c0ca1d052.jpg",
+     "caption": "Gran-Turismo-Esports-Finale mit Lichtshow und Publikum in Singapur"
+    },
+    {
+     "src": "photos/da2112bc1451a7f271d9d1bb316973ff.jpg",
+     "caption": "Gran Turismo Esports-Finale mit Lichtshow vor großem Publikum"
+    },
+    {
+     "src": "photos/8b9d87023fca7547e1cb8f8264e47f81.jpg",
+     "caption": "Gran Turismo Esports-Finale mit roter Lichtshow vor Publikum"
+    }
+   ]
+  },
+  {
+   "id": "amsterdam",
+   "name": "Amsterdam",
+   "region": "Theater Amsterdam",
+   "country": "Niederlande",
+   "cc": "NL",
+   "lat": 52.3935,
+   "lon": 4.8875,
+   "date": "2024-12-08",
+   "note": "Gran Turismo World Series 2024 – World Finals. Der Nations Cup beschließt die Saison im Theater am IJ.",
+   "photos": [
+    {
+     "src": "photos/amsterdam-nations-cup-2024.jpg",
+     "caption": "Nach dem Nations-Cup-Finale – alle drängen auf die Bühne"
+    },
+    {
+     "src": "photos/e3f62131c01f25b29b0c3603b7e36e08.jpg",
+     "caption": "Gran Turismo World Series Finals 2024: Fahrer an Simulatoren vor Riesenleinwand"
+    },
+    {
+     "src": "photos/980c5dff240cd7a0683da4355dd40d36.jpg",
+     "caption": "Manufacturers Cup beim Gran Turismo World Series Finale in Amsterdam"
+    },
+    {
+     "src": "photos/73b108c747c1912170d73415b5a710aa.jpg",
+     "caption": "Gran Turismo Esport-Arena mit Simulatoren, Leinwänden und roten Sitzreihen"
+    },
+    {
+     "src": "photos/fd4876f5514ce1950a80ea96dfdb568b.jpg",
+     "caption": "Gran Turismo World Series Manufacturers Cup in roter Eventhalle"
+    },
+    {
+     "src": "photos/8728ffb86ce1db1db5fd9609c0445c80.jpg",
+     "caption": "Gran Turismo World Series Nations Cup: Bühne und Publikum"
+    }
+   ]
+  },
+  {
+   "id": "abu-dhabi-11f1",
+   "name": "Abu Dhabi",
+   "region": "Veranstaltungshalle (Yas Island)",
+   "country": "Vereinigte Arabische Emirate",
+   "cc": "AE",
+   "lat": 24.4459,
+   "lon": 54.592,
+   "date": "",
+   "note": "",
+   "photos": [
+    {
+     "src": "photos/6736e089a69ae508b0e9a57089744901.jpg",
+     "caption": "Leere Veranstaltungshalle mit schwarzen Vorhängen, Blick von der Galerie"
+    }
+   ]
+  },
+  {
+   "id": "berlin-caai",
+   "name": "Berlin",
+   "region": "Friedrichshain (Uber Arena, Gran Turismo World Series)",
+   "country": "Deutschland",
+   "cc": "DE",
+   "lat": 52.5051,
+   "lon": 13.4435,
+   "date": "",
+   "note": "",
+   "photos": [
+    {
+     "src": "photos/351dc9e341d35c90784150525b6885d6.jpg",
+     "caption": "Regiepult beim Gran Turismo World Series Finale in Berlin"
+    },
+    {
+     "src": "photos/0838e541304ca31d2cd70ada08172ab6.jpg",
+     "caption": "Blick vom Regiepult auf eine Bühnenshow mit Lichttechnik"
+    },
+    {
+     "src": "photos/b22f50d85ed4edd61fcc6edb7120826b.jpg",
+     "caption": "Gran-Turismo-Event mit Publikum, Lichtshow und Konzeptauto in dunkler Halle"
+    }
+   ]
+  },
+  {
+   "id": "fukuoka-aj02",
+   "name": "Fukuoka",
+   "region": "Gran Turismo World Series 2025 World Finals, Veranstaltungshalle",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 33.6041,
+   "lon": 130.4034,
+   "date": "",
+   "note": "",
+   "photos": [
+    {
+     "src": "photos/5d14773bc6cf82d1eca3add7d9ea0ba6.jpg",
+     "caption": "Rot beleuchtete Bühne beim Gran Turismo World Finals in Fukuoka"
+    },
+    {
+     "src": "photos/d42df2a7db624f2b23be643687309d4c.jpg",
+     "caption": "Gran Turismo World Series: Manufacturers Cup vor großem Publikum"
+    },
+    {
+     "src": "photos/78a3f04edaf75dd6adabe9e607446ead.jpg",
+     "caption": "Gran Turismo World Series Event vor vollem Publikum, Bühne in Blau"
+    },
+    {
+     "src": "photos/53dfee25cc6b98683cae3dd13de0d9c3.jpg",
+     "caption": "GT World Series Bühne mit Lichtshow und Publikum in Fukuoka"
+    },
+    {
+     "src": "photos/22ec51bd053c01d6ca7cdba530d37e8a.jpg",
+     "caption": "Gran Turismo World Series: Publikum vor der großen LED-Wand"
+    }
+   ]
+  },
+  {
+   "id": "london-u8l8",
+   "name": "London",
+   "region": "Gran Turismo World Series Finals, Arena in West London (Wood Lane)",
+   "country": "Vereinigtes Königreich",
+   "cc": "GB",
+   "lat": 51.5102,
+   "lon": -0.2251,
+   "date": "",
+   "note": "",
+   "photos": [
+    {
+     "src": "photos/078b03359382b603f22897d8051d5649.jpg",
+     "caption": "Beleuchtete E-Sport-Arena mit roten Sitzen und Rennsimulatoren"
+    },
+    {
+     "src": "photos/e5aa170a12781f71e0a386682e9353da.jpg",
+     "caption": "Gran Turismo World Series 2025: Bühne in London vor dem Start"
+    },
+    {
+     "src": "photos/ddf2ce5eb8a0c687d91274f15bcef6f7.jpg",
+     "caption": "Bühne der GT World Series 2025 in London vor dem Start"
+    }
+   ]
+  },
+  {
+   "id": "los-angeles-wjys",
+   "name": "Los Angeles",
+   "region": "Historisches Theater mit gewölbtem Proszenium, Gran Turismo Event-Bühne",
+   "country": "USA",
+   "cc": "US",
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "date": "",
+   "note": "",
+   "photos": [
+    {
+     "src": "photos/836459b4b365fbcf97ff56cc3c1b4b37.jpg",
+     "caption": "Rot beleuchtetes Theater vor einem Gran-Turismo-Turnier"
+    },
+    {
+     "src": "photos/29cec707353532383156d0c813281fad.jpg",
+     "caption": "Rot beleuchtetes Theater mit Gran-Turismo-Rennsimulatoren auf der Bühne"
+    },
+    {
+     "src": "photos/2318f5a1602c0a5beabf643d0313c764.jpg",
+     "caption": "Rot beleuchtete Theaterbühne beim Gran Turismo World Series Finale in Los Angeles"
+    }
+   ]
+  },
+  {
+   "id": "mailand-trcs",
+   "name": "Mailand",
+   "region": "Theater (Gran Turismo World Series 2026, Rd.1 Mailand)",
+   "country": "Italien",
+   "cc": "IT",
+   "lat": 45.4642,
+   "lon": 9.19,
+   "date": "",
+   "note": "",
+   "photos": [
+    {
+     "src": "photos/ffe2b8ad9e62f7049deec8d0b1b9275f.jpg",
+     "caption": "Gran Turismo World Series 2026: Bühne im roten Theater"
+    },
+    {
+     "src": "photos/7ef6babb50834a85520bc65a5c590b5f.jpg",
+     "caption": "Blau beleuchtete Bühne beim Gran Turismo Nations Cup 2026 in Mailand"
+    },
+    {
+     "src": "photos/6cee77a515b1fe095a4715a88954bdf6.jpg",
+     "caption": "Rot beleuchtetes Theater beim GT World Series Auftakt in Mailand"
+    },
+    {
+     "src": "photos/3cdf882eabab292c86e6675320d39f2a.jpg",
+     "caption": "Rote Theaterbühne beim Gran Turismo World Series Auftakt in Mailand"
+    },
+    {
+     "src": "photos/22de3043d93f7bafd8ef3e8fb890e9b3.jpg",
+     "caption": "Leerer Theatersaal vor dem Gran Turismo Nations Cup in Mailand"
+    }
+   ]
+  },
+  {
+   "id": "montreal-x20d",
+   "name": "Montreal",
+   "region": "Gran Turismo World Series, Manufacturers Cup (Veranstaltungsort nicht erkennbar)",
+   "country": "Kanada",
+   "cc": "CA",
+   "lat": 45.5019,
+   "lon": -73.5674,
+   "date": "",
+   "note": "",
+   "photos": [
+    {
+     "src": "photos/3402a4cc29973c56478b73666868215e.jpg",
+     "caption": "Gran Turismo World Series Grand Final 2024 in Montreal"
+    },
+    {
+     "src": "photos/920b31111bc5c6889bc0f03d688d0c8f.jpg",
+     "caption": "Gran Turismo World Series Grand Final 2024 in Montreal"
+    },
+    {
+     "src": "photos/cfcbd221e369115846e7b3527efbeeec.jpg",
+     "caption": "Bühne der Gran Turismo World Series 2024 in Montreal"
+    },
+    {
+     "src": "photos/c4a226f3572706d634a93cf09d58766c.jpg",
+     "caption": "Aufbau der Bühne bei der Gran Turismo World Series in Montreal"
+    },
+    {
+     "src": "photos/e3879ce96320e51754c119f6aea374ba.jpg",
+     "caption": "Aufbau der Gran Turismo World Series 2024 in Montreal"
+    }
+   ]
+  },
+  {
+   "id": "prag-oku2",
+   "name": "Prag",
+   "region": "Gran Turismo World Series (E-Sport-Bühne)",
+   "country": "Tschechien",
+   "cc": "CZ",
+   "lat": 50.0872,
+   "lon": 14.4286,
+   "date": "",
+   "note": "",
+   "photos": [
+    {
+     "src": "photos/03f4475041e5a51ca9d172307bd84a98.jpg",
+     "caption": "Gran Turismo E-Sport-Bühne mit Rennsimulatoren und roter Lichtshow"
+    },
+    {
+     "src": "photos/e44592e87da13a4babd0462076e80453.jpg",
+     "caption": "Rote Samtsitze im leeren Theatersaal, Lichtstrahlen im Nebel"
+    },
+    {
+     "src": "photos/10af6fc94a48dd131243e2154e49e3bd.jpg",
+     "caption": "Bühne der Gran Turismo World Series 2024 in Prag"
+    },
+    {
+     "src": "photos/e17fea3cffc9ed54a15c5c9c348f0f1c.jpg",
+     "caption": "Bühne der Gran Turismo World Series 2024 in Prag"
+    },
+    {
+     "src": "photos/38d910583b496f908628518e2de83904.jpg",
+     "caption": "Gran Turismo World Series: Bühne in blau beleuchteter Kirchenhalle"
+    },
+    {
+     "src": "photos/2016785be9c1f9324644790540307284.jpg",
+     "caption": "Blau beleuchtete Arena bei der Gran Turismo World Series"
+    }
+   ]
+  }
+ ],
+ "logo": "logo.png"
+}

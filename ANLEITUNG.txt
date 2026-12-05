@@ -1,0 +1,10 @@
+Weltkarte – Upload zu GitHub Pages
+
+1. ZIP entpacken.
+2. Im GitHub-Repository: Add file > Upload files.
+3. ALLE entpackten Dateien und den Ordner photos hineinziehen (index.html muss direkt im Repository liegen, nicht in einem Unterordner).
+4. Commit changes.
+5. Settings > Pages: Deploy from a branch, Branch main, Ordner / (root), Save.
+6. Nach 1-2 Minuten https://BENUTZERNAME.github.io/REPOSITORY/ öffnen.
+
+Die Seite braucht keinen Claude-Login. Neue Fotos: in Claude erneut exportieren und die Dateien im Repository ersetzen.
