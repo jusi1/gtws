@@ -1,0 +1,46 @@
+{
+  "places": [
+    {
+      "id": "tokio",
+      "name": "Tokio",
+      "region": "Shibuya LOVEZ",
+      "country": "Japan",
+      "cc": "JP",
+      "lat": 35.6595,
+      "lon": 139.7005,
+      "date": "2026-12-04",
+      "note": "Gran Turismo World Series 2026 – World Finals. Die Bühne kurz vor dem großen Finale: Rigs, Lichtshow und Kamerakran sind bereit.",
+      "photos": [
+        { "src": "photos/tokio-world-finals-2026.jpg", "caption": "World Finals Tokyo – Bühne beim Aufbau vor dem Manufacturers Cup" }
+      ]
+    },
+    {
+      "id": "singapur",
+      "name": "Singapur",
+      "region": "Sands Theatre, Marina Bay Sands",
+      "country": "Singapur",
+      "cc": "SG",
+      "lat": 1.2834,
+      "lon": 103.8607,
+      "date": "2026-10-03",
+      "note": "Gran Turismo World Series 2026 – Round 3, das erste World-Series-Event in Südostasien.",
+      "photos": [
+        { "src": "photos/singapur-round3-2026.jpg", "caption": "Grand Final im Sands Theatre – Runde 5 von 20 auf der großen Leinwand" }
+      ]
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "region": "Theater Amsterdam",
+      "country": "Niederlande",
+      "cc": "NL",
+      "lat": 52.3935,
+      "lon": 4.8875,
+      "date": "2024-12-08",
+      "note": "Gran Turismo World Series 2024 – World Finals. Der Nations Cup beschließt die Saison im Theater am IJ.",
+      "photos": [
+        { "src": "photos/amsterdam-nations-cup-2024.jpg", "caption": "Nach dem Nations-Cup-Finale – alle drängen auf die Bühne" }
+      ]
+    }
+  ]
+}
